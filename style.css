@@ -1,0 +1,50 @@
+
+* {
+    font-family: 'Iowan Old Style';
+}
+body {
+    background-color: khaki;
+}
+h1 {
+    font-family: 'Iowan Old Style';
+    font-weight: 600;
+    font-style: italic;
+    font-size: 70px;
+    
+}
+
+img {
+    width: 200px;
+    height: auto;
+}
+.recipes {
+    font-family: 'Iowan Old Style';
+    display: inline-block;
+    font-size: 16px;
+    border: 6px solid darkgoldenrod;
+    margin: 8px;
+    padding: 6px;
+    color: brown;
+    font-size: 34px;
+}
+.recipe_container {
+    height: 100%;
+    display: flex;
+}
+.recipe_list {
+    display: inline-block;
+    width: 48%;
+    margin: 1px;
+    vertical-align: top;
+    border: 10px solid darkgoldenrod;
+    margin: 10px;
+    box-sizing: border-box;
+
+}
+h2 {
+    text-align: center;
+    font-size: 30px;
+}
+ul, ol {
+    font-size: 20px;
+}
